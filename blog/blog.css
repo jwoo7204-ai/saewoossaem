@@ -1,0 +1,43 @@
+:root{color-scheme:light;--bg:#fbf8ef;--ink:#0f1c33;--sub:#4f5d70;--co:#22603f;--co2:#e7f2eb;--nv:#1f3b70;--line:#e7e1d1;--card:#f4efe2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;padding-bottom:84px}
+a{color:var(--co)}
+img{max-width:100%;height:auto;border-radius:14px;display:block}
+.top{position:sticky;top:0;z-index:5;background:rgba(251,248,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:14px;min-height:60px}
+.top .home{font-weight:800;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px}
+.top .home img{width:34px;height:auto;border-radius:0}
+.top .links{margin-left:auto;display:flex;gap:16px;font-size:15px}
+.top .links a{color:var(--sub);text-decoration:none}
+.in{max-width:760px;margin:0 auto;padding:0 20px}
+.wide{max-width:1000px}
+.crumb{font-size:14px;color:var(--sub);margin:22px 0 6px}
+.crumb a{color:var(--sub)}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25;letter-spacing:-.02em;margin:8px 0 12px}
+h2{font-size:clamp(22px,3.4vw,27px);line-height:1.35;margin:44px 0 10px;padding-top:6px;border-top:2px solid var(--line)}
+h3{font-size:19px;margin:26px 0 6px}
+.meta{color:var(--sub);font-size:14px;margin-bottom:22px}
+.lead{font-size:19px;color:var(--ink);background:var(--co2);border-radius:14px;padding:16px 20px}
+.box{background:var(--card);border-radius:14px;padding:14px 20px;margin:18px 0}
+.box b{color:var(--co)}
+ol li,ul li{margin:6px 0}
+figure{margin:22px 0}
+figcaption{font-size:14px;color:var(--sub);margin-top:6px}
+.cta{margin:44px 0 20px;background:var(--nv);color:#fff;border-radius:18px;padding:26px 22px;text-align:center}
+.cta p{margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:800;text-decoration:none;background:#fee500;color:#191600}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.faq details{border-bottom:1px solid var(--line);padding:10px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0}
+.tags span{font-size:13px;background:var(--card);border-radius:999px;padding:4px 12px;color:var(--sub)}
+.list{display:grid;gap:16px;margin:24px 0 40px}
+.post{display:grid;grid-template-columns:150px 1fr;gap:18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;text-decoration:none;color:var(--ink)}
+.post img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.post b{font-size:19px;line-height:1.4;display:block}
+.post small{color:var(--sub);display:block;margin-top:6px;font-size:15px;line-height:1.6}
+.post em{font-style:normal;font-size:13px;color:var(--co);font-weight:700}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0;color:var(--sub);font-size:14px}
+.dock{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,239,.96);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:6}
+.dock .btn{width:100%;max-width:420px}
+@media (max-width:600px){body{font-size:16px}.top .links a:not(.k){display:none}.post{grid-template-columns:96px 1fr;gap:12px}.post b{font-size:17px}.post small{font-size:14px}}
